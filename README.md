@@ -1,23 +1,18 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:00D4AA&height=220&section=header&text=Abderrahim%20Boussyf&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Applied%20AI%20%7C%20RAG%20%26%20LLM%20Evals%20%7C%20MLOps&descSize=16&descAlignY=55&descAlign=50" width="100%"/>
-
-<a href="https://boussyf0.github.io/portfol/">
-  <img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>&nbsp;
-<a href="https://www.linkedin.com/in/abderrahim-boussyf-167539175/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>&nbsp;
-<a href="mailto:Boussyf0@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>&nbsp;
-<a href="https://github.com/Boussyf0">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
----
+<p align="center">
+  <a href="https://boussyf0.github.io/portfol/">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=161B22" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/abderrahim-boussyf-167539175/">
+    <img src="https://img.shields.io/badge/in-LinkedIn-0A66C2?style=for-the-badge&labelColor=161B22" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:Boussyf0@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Boussyf0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=161B22" alt="Email"/>
+  </a>
+  <a href="https://github.com/Boussyf0?tab=repositories">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-00D4AA?style=for-the-badge&logo=github&logoColor=white&labelColor=161B22" alt="GitHub Repositories"/>
+  </a>
+</p>
 
 ## Abderrahim Boussyf in 15 seconds
 
@@ -141,7 +136,9 @@
 ## Contribution activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Boussyf0&bg_color=0D1117&color=00D4AA&line=00D4AA&point=FF6446&area=true&area_color=00D4AA&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="Contribution Activity"/>
+  <a href="https://github.com/Boussyf0">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Boussyf0&bg_color=0D1117&color=00D4AA&line=00D4AA&point=FF6446&area=true&area_color=00D4AA&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="Abderrahim Boussyf GitHub Contribution Activity"/>
+  </a>
 </div>
 
 ---
